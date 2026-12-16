@@ -53,7 +53,7 @@ export const approvedBrands: ApprovedBrand[] = [
     logo: "/images/brands/phoenix-contact.svg",
   },
   {
-    name: "Larsen & Toubro (L&T)",
+    name: "Larsen & Toubro",
     category: "Switchgear, Process Valves & Electrical Equipment",
     logo: "/images/brands/larsen-toubro.svg",
   },

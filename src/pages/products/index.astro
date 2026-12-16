@@ -108,19 +108,10 @@ const breadcrumbs = [
                 <!-- Action Links -->
                 <div class="mt-6 pt-4 border-t border-industrial-border flex flex-wrap items-center gap-3">
                   <a
-                    href={`/products/${category.slug}/`}
+                    href={`/contact/?division=${category.slug}#rfq`}
                     class="inline-flex items-center justify-center px-5 py-2.5 bg-ink text-white font-display font-semibold text-xs uppercase tracking-wider rounded hover:bg-bronze-700 transition-colors shadow-soft-sm"
                   >
-                    <span>Dedicated Technical Specs</span>
-                    <svg class="w-3.5 h-3.5 ml-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                    </svg>
-                  </a>
-                  <a
-                    href={`/contact/?division=${category.slug}#rfq`}
-                    class="inline-flex items-center justify-center px-5 py-2.5 bg-white text-bronze-800 border border-bronze-300 font-display font-semibold text-xs uppercase tracking-wider rounded hover:bg-bronze-50 transition-colors"
-                  >
-                    Quote This Division &rarr;
+                    <span>Quote This Division &rarr;</span>
                   </a>
                 </div>
               </div>
@@ -156,10 +147,10 @@ const breadcrumbs = [
                 ))}
               </div>
               <a
-                href={`/products/${category.slug}/`}
+                href={`/contact/?division=${category.slug}#rfq`}
                 class="font-semibold text-bronze-700 hover:text-bronze-900 shrink-0"
               >
-                View technical data sheet guide &rarr;
+                Request Division Quote &rarr;
               </a>
             </div>
           </div>

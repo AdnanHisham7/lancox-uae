@@ -1,7 +1,6 @@
 ---
 import { siteConfig } from "@/config/site.config";
 import { productCategories } from "@/data/products";
-import { industries } from "@/data/industries";
 
 const currentYear = new Date().getFullYear();
 ---
@@ -66,7 +65,7 @@ const currentYear = new Date().getFullYear();
 
   <!-- Main Footer Content -->
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10" data-motion-stagger>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10" data-motion-stagger>
       
       <!-- Brand & NAP (Name, Address, Phone) Column (Span 2) -->
       <div class="lg:col-span-2 space-y-5" data-motion-item>
@@ -144,7 +143,7 @@ const currentYear = new Date().getFullYear();
           {productCategories.map((cat) => (
             <li>
               <a
-                href={`/products/${cat.slug}/`}
+                href={`/products/#${cat.slug}`}
                 class="hover:text-bronze-700 hover:translate-x-0.5 inline-block transition-transform text-ink-secondary"
               >
                 {cat.name}
@@ -162,34 +161,7 @@ const currentYear = new Date().getFullYear();
         </ul>
       </div>
 
-      <!-- Column 3: Industries Served -->
-      <div data-motion-item>
-        <h3 class="font-display font-bold text-sm uppercase tracking-wider text-ink mb-4">
-          Industries Served
-        </h3>
-        <ul class="space-y-2.5 text-xs">
-          {industries.map((ind) => (
-            <li>
-              <a
-                href={`/industries/#${ind.id}`}
-                class="hover:text-bronze-700 hover:translate-x-0.5 inline-block transition-transform text-ink-secondary"
-              >
-                {ind.name}
-              </a>
-            </li>
-          ))}
-          <li class="pt-1">
-            <a
-              href="/industries/"
-              class="font-semibold text-bronze-700 hover:underline flex items-center gap-1"
-            >
-              All Industry Capabilities &rarr;
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <!-- Column 4: Quick Links & Trading Network -->
+      <!-- Column 3: Quick Links & Trading Network -->
       <div data-motion-item>
         <h3 class="font-display font-bold text-sm uppercase tracking-wider text-ink mb-4">
           Corporate & Network
@@ -208,7 +180,7 @@ const currentYear = new Date().getFullYear();
             <a href="/trade-network/#brands" class="hover:text-bronze-700 text-ink-secondary">Approved Brand Portfolio</a>
           </li>
           <li>
-            <a href="/trade-network/#clients" class="hover:text-bronze-700 text-ink-secondary">Key Clients (DEWA, Sharjah)</a>
+            <a href="/trade-network/#clients" class="hover:text-bronze-700 text-ink-secondary">Key UAE Clients</a>
           </li>
           <li>
             <a href="/contact/" class="hover:text-bronze-700 text-ink-secondary">Contact & Office Map</a>

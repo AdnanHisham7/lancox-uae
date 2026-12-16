@@ -8,7 +8,7 @@ import { siteConfig } from "@/config/site.config";
 
 const seoTitle = "Global Trade Network & Approved Brands | LANCOX FZCO Dubai";
 const seoDescription =
-  "Explore LANCOX FZCO's global procurement network. Supplying authorized manufacturing brands (Schneider Electric, Siemens, ABB, OMRON, Phoenix Contact, Honeywell, L&T) to esteemed clients including DEWA and Sharjah Municipality.";
+  "Explore LANCOX FZCO's global procurement network. Supplying authorized manufacturing brands (Schneider Electric, Siemens, ABB, OMRON, Phoenix Contact, Honeywell, Larsen & Toubro) to esteemed clients including DEWA, Sharjah Municipality, and Sharjah Police Headquarters.";
 
 const breadcrumbs = [
   { label: "Global Trade Network", href: "/trade-network/" }
@@ -38,7 +38,7 @@ const breadcrumbs = [
           Global Supplier & Trade Network
         </h1>
         <p class="mt-4 text-base sm:text-lg text-ink-secondary leading-relaxed">
-          Headquartered in Dubai, UAE, LANCOX FZCO serves as a strategic trading bridge connecting premier international manufacturing brands to key public sector clients — including <strong>Dubai Electricity and Water Authority (DEWA)</strong> and <strong>Sharjah Municipality</strong> — as well as regional contractors and industrial enterprises.
+          Headquartered in Dubai, UAE, LANCOX FZCO serves as a strategic trading bridge connecting premier international manufacturing brands to key public sector clients — including <strong>Dubai Electricity and Water Authority (DEWA)</strong>, <strong>Sharjah Municipality</strong>, and <strong>Sharjah Police Headquarters</strong> — as well as regional contractors and industrial enterprises.
         </p>
         <div class="mt-6 flex flex-wrap gap-3">
           <a
@@ -51,7 +51,7 @@ const breadcrumbs = [
             href="#clients"
             class="px-5 py-2.5 bg-white border border-industrial-border text-ink font-display font-semibold text-xs uppercase tracking-wider rounded hover:border-bronze-500 hover:text-bronze-800 transition-colors shadow-soft-sm"
           >
-            Our Clients (DEWA & Sharjah Municipality)
+            Our Key Clients
           </a>
           <a
             href="#corridors"
@@ -150,22 +150,9 @@ const breadcrumbs = [
                 )}
               </div>
 
-              <!-- Brand Name & Category -->
-              <div class="text-left">
-                <div class="flex items-center gap-1.5">
-                  <span class="font-display font-bold text-sm sm:text-base text-ink tracking-tight group-hover:text-bronze-700 transition-colors">
-                    {brand.name}
-                  </span>
-                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" title="Verified Genuine Partner"></span>
-                </div>
-                <span class="text-[11px] text-ink-muted block leading-none mt-0.5 font-medium">
-                  {brand.category}
-                </span>
-              </div>
-
-              <!-- Verified Badge Tag -->
-              <span class="text-[9px] uppercase tracking-wider font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200 hidden md:inline-block ml-1">
-                Verified
+              <!-- Brand Name -->
+              <span class="font-display font-bold text-sm sm:text-base text-ink tracking-tight group-hover:text-bronze-700 transition-colors">
+                {brand.name}
               </span>
             </div>
           );

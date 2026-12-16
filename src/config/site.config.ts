@@ -97,7 +97,6 @@ export const siteConfig: SiteConfig = {
     { label: "Home", href: "/" },
     { label: "About", href: "/about/" },
     { label: "Products", href: "/products/" },
-    { label: "Industries", href: "/industries/" },
     { label: "Trade Network", href: "/trade-network/" },
     { label: "Contact", href: "/contact/" },
   ],

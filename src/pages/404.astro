@@ -3,7 +3,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import { productCategories } from "@/data/products";
 
 const seoTitle = "404 - Page Not Found | LANCOX FZCO";
-const seoDescription = "The requested page could not be located. Please browse LANCOX FZCO's industrial products, industries, or contact our commercial procurement desk.";
+const seoDescription = "The requested page could not be located. Please browse LANCOX FZCO's industrial products, global trade network, or contact our commercial procurement desk.";
 ---
 
 <BaseLayout title={seoTitle} description={seoDescription} noindex={true}>
@@ -43,7 +43,7 @@ const seoDescription = "The requested page could not be located. Please browse L
         <div class="flex flex-wrap justify-center gap-2">
           {productCategories.map((cat) => (
             <a
-              href={`/products/${cat.slug}/`}
+              href={`/products/#${cat.slug}`}
               class="px-3 py-1.5 bg-white border border-industrial-border text-xs text-ink rounded hover:border-bronze-500 hover:text-bronze-800 transition-colors"
             >
               {cat.shortName}
