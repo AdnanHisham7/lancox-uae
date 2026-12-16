@@ -7,7 +7,7 @@
 
 ## 1. Technical Stack & Architecture
 
-- **Static Site Generator**: [Astro 5](https://astro.build/) with TypeScript
+- **Static Site Generator**: [Astro 7](https://astro.build/) with TypeScript
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/) with a bespoke Light Mode Industrial design system:
   - **Canvas Background**: Architectural Warm Ivory (`#fbfaf7` / `#f5f3ed`)
   - **Typography**: Deep Industrial Graphite (`#12161c`) & Muted Charcoal (`#4b5563`)
@@ -23,18 +23,12 @@
 
 | Route | Canonical Purpose & SEO Focus |
 | :--- | :--- |
-| [`/`](https://lancoxuae.com/) | **Homepage**: Cinematic hero, verified credibility strip, 5 core capabilities, 6 industries preview, Why LANCOX pillars, continuous marquee, and final RFQ CTA. |
-| [`/about/`](https://lancoxuae.com/about/) | **About LANCOX FZCO**: Corporate profile, JAFZA location advantages, vision, mission, and 4 core operational objectives. |
-| [`/products/`](https://lancoxuae.com/products/) | **Products Hub**: Unified technical catalog overview covering all 5 core divisions with specification filters. |
-| [`/products/electrical/`](https://lancoxuae.com/products/electrical/) | **Electrical Division**: LV/MV/HV cables, conduits, switchgear, RMUs, transformers, explosion-proof fittings, lighting, and cable containment. |
-| [`/products/mechanical/`](https://lancoxuae.com/products/mechanical/) | **Mechanical Division**: Seamless/ERW/SAW pipes, industrial valves (gate, globe, ball, check, MOV), pumps, compressors, boilers, and flanges. |
-| [`/products/equipment-tools/`](https://lancoxuae.com/products/equipment-tools/) | **Equipment & Tools Division**: Professional hand tools (1000V insulated), torque wrenches, diagnostic inspection instruments, underground cable detectors, and sheath fault locators. |
-| [`/products/instrumentation/`](https://lancoxuae.com/products/instrumentation/) | **Instrumentation Division**: Stainless tubing, compression fittings, flow meters, pressure transmitters, manifolds, RTDs, and fire & gas detectors. |
-| [`/products/safety/`](https://lancoxuae.com/products/safety/) | **Safety Division**: Certified PPE, EN ISO safety shoes, FR coveralls (NFPA 2112), helmets, protective eyewear, and firefighting equipment. |
-| [`/industries/`](https://lancoxuae.com/industries/) | **Industries Served**: Deep technical breakdown of 6 sectors (Oil & Gas, Petrochemical, Energy, Construction, Processing & Manufacturing, General Industries). |
-| [`/trade-network/`](https://lancoxuae.com/trade-network/) | **Trade Network**: Global sourcing corridors, AML (Approved Manufacturer List) compliance, and international engineering standards (API, ASME, ASTM, IEC, DIN). |
-| [`/contact/`](https://lancoxuae.com/contact/) | **Contact & RFQ Center**: Verified JAFZA office address, direct telephone/mobile links, WhatsApp desk, and interactive RFQ quotation form. |
-| [`/404/`](https://lancoxuae.com/404/) | **404 Not Found**: Helpful error page with search intent recovery and `noindex` directive. |
+| [`/`](https://lancoxuae.com/) | **Homepage**: Hero slider (3 divisions & regional presence), 4 core credentials, company introduction, 5 product division cards, approved brands marquee, trusted UAE clients, industries overview, and RFQ form. |
+| [`/about/`](https://lancoxuae.com/about/) | **About LANCOX FZCO**: Corporate profile, operating principles, vision & mission, 4 corporate objectives, and Dubai logistics base. |
+| [`/products/`](https://lancoxuae.com/products/) | **Products Hub**: Unified technical supply catalog covering all 5 core divisions (`#electrical`, `#mechanical`, `#equipment-tools`, `#instrumentation`, `#safety`), approved brands marquee, and multi-division RFQ CTA. |
+| [`/trade-network/`](https://lancoxuae.com/trade-network/) | **Trade Network**: Global logistics routing map, approved brands & manufacturers portfolio, sourcing integrity pillars, continuous marquee, trusted UAE clients, and global trade corridors. |
+| [`/contact/`](https://lancoxuae.com/contact/) | **Contact & RFQ Center**: Verified Dubai Traders Market / Yiwu Market office address, direct telephone/WhatsApp links, and interactive RFQ quotation form. |
+| [`/404/`](https://lancoxuae.com/404/) | **404 Not Found**: Helpful error page with quick product division jumps and `noindex` directive. |
 
 ---
 
@@ -101,6 +95,9 @@ node scripts/seo-audit.mjs
 ---
 
 ## 5. Deployment Options (Pure Static Hosting)
+
+> **Custom Domain vs. GitHub Pages Subpath (`astro.config.mjs`)**:  
+> The repository is currently configured for GitHub Pages staging (`site: 'https://AdnanHisham7.github.io'`, `BASE_PATH = '/lancox-uae'`). Before deploying to the production custom domain (`lancoxuae.com`), update `astro.config.mjs` to set `site: 'https://lancoxuae.com'` and `BASE_PATH = ''`.
 
 The generated `./dist` directory can be deployed directly to any static web host or CDN:
 
@@ -182,4 +179,4 @@ The contact form in `src/components/ContactForm.astro` is completely provider-ag
 
 ## 8. Client Verification Notice
 
-All company data, location coordinates in Yiwu Market / Dubai Traders Market, telephone numbers, emails, scopes, and objectives are derived strictly from the official **LANCOX FZCO** profile. No unverified claims, fake project counts, or unauthorized third-party logos were introduced.
+All company data, location coordinates in Yiwu Market / Dubai Traders Market, telephone numbers, emails, scopes, trusted UAE client references (**DEWA**, **Sharjah Municipality**, and **Sharjah Police Headquarters**), and objectives are derived from verified **LANCOX FZCO** client details and official brand/authority assets.

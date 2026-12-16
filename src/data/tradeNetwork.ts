@@ -55,7 +55,7 @@ export const approvedBrands: ApprovedBrand[] = [
   {
     name: "Larsen & Toubro",
     category: "Switchgear, Process Valves & Electrical Equipment",
-    logo: "/images/brands/larsen-toubro.svg",
+    logo: "/images/brands/larsen-toubro.png",
   },
   {
     name: "Tanbos",
