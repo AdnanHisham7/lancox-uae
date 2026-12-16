@@ -24,12 +24,6 @@
     -moz-osx-font-smoothing: grayscale;
   }
 
-  @media (min-width: 1024px) {
-    html {
-      font-size: 87.5%; /* ~14px base on desktop — compact view to match preferred sizing */
-    }
-  }
-
   body {
     min-height: 100vh;
     overflow-x: hidden;
